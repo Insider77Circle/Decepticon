@@ -17,6 +17,7 @@ dated version section and add a comparison link.
 
 ## [Unreleased]
 
+- Proposed preservation of stopped v2.2.2 system and supported custom assistant versions, including duplicate version rows and their original order, during the Quantum migration. Unsupported data still requires separate recovery work; this is not a complete upgrade or RC release qualification ([PR #2099](https://github.com/BitterSecurity/Decepticon/pull/2099); [issue #2034](https://github.com/BitterSecurity/Decepticon/issues/2034)).
 - Changelog sync review for the protected status-convergence rule and correction of merged #2091 ([PR #2092](https://github.com/BitterSecurity/Decepticon/pull/2092)).
 - Merged mechanical synchronization of four already-merged PR statuses in this version history; no product behavior or release status changes ([PR #2091](https://github.com/BitterSecurity/Decepticon/pull/2091)).
 - Merged refusal of `decepticon update --force` when a release channel selects a version older than the installed launcher, preserving configuration and image compatibility for RC installs ([PR #2088](https://github.com/BitterSecurity/Decepticon/pull/2088); [issue #2087](https://github.com/BitterSecurity/Decepticon/issues/2087)).
